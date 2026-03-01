@@ -1,2 +1,2 @@
-# rajshriMahajan
+# RajshriMahajan
 This is my first GitHub Repositoy
